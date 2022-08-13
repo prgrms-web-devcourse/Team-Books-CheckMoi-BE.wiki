@@ -2,7 +2,7 @@
 
 ## 팀구성
 
-### BE
+### 💙 BE 백둥이
 <table>
   <tr>
     <td align="center"><b>kuber/쿠버</b></td>
@@ -41,7 +41,7 @@
 </table>
 
 
-### FE
+### 💛 FE 프롱이
 <table>
   <tr>
     <td align="center"><b>Retto/레토</b></td>
@@ -90,7 +90,11 @@
 
 ### 🔹 커뮤니케이션
 
-### 🔹 기술 스택
+
+### 🔹 BE 기술 스택
+
+### 🔹 FE 기술 스택
+
 
 ### 🔹 기능 정의
 
