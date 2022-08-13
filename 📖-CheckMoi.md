@@ -95,29 +95,6 @@
 
 <br/>
 
-## 💻 기술 스택
-<html>
-<body>
-<!--StartFragment-->
-
-카테고리 | 사용 툴
--- | --
-언어 | Java JDK 17
-빌드 | Gradle
-DB | AWS RDS + MySQL8
-ORM | Data JPA + QueryDsl
-문서화 | RestDocs + Swagger
-테스트 | Junit5, Mockito
-보안 | Spring Security + OAuth2
-CI | Github Action
-CD | Jenkins
-
-<!--EndFragment-->
-</body>
-</html>
-
-<br/>
-
 ## ⚡ Quick Access
 #### [🔖 CheckMoi Wiki](https://github.com/prgrms-web-devcourse/Team-Books-CheckMoi-BE/wiki)
 #### [🔖 CheckMoi Notion](https://www.notion.so/backend-devcourse/06-Books-dab9bffd2494431f9cb0a23a37119e4a)
