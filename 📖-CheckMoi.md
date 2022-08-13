@@ -47,7 +47,7 @@
 </table>
 
 
-### 🔸 FE 프롱이
+### 🔹 FE 프롱이
 <table>
   <tr>
     <td align="center"><b>Retto/레토</b></td>
