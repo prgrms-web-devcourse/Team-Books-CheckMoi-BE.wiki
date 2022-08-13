@@ -124,17 +124,7 @@ CD | Jenkins
 <br/>
 
 ## 📔 Quick Access
-### [🔖 CheckMoi 위키](https://github.com/prgrms-web-devcourse/Team-Books-CheckMoi-BE/wiki)
-### [🔖 CheckMoi 노션](https://www.notion.so/backend-devcourse/06-Books-dab9bffd2494431f9cb0a23a37119e4a)
+### [🔖 CheckMoi Wiki](https://github.com/prgrms-web-devcourse/Team-Books-CheckMoi-BE/wiki)
+### [🔖 CheckMoi Notion](https://www.notion.so/backend-devcourse/06-Books-dab9bffd2494431f9cb0a23a37119e4a)
 ### [🔖 개발 서버](https://dev.checkmoi.ga)
 ### [🔖 운영 서버](https://checkmoi.ga)
-
-<br/>
-
-## 📔 WIKI 링크들
-[프로젝트 기획]()  
-[협업 방식]()  
-[프로젝트 설계]()  
-[기술 선택 의사결정](https://github.com/prgrms-web-devcourse/Team-Books-CheckMoi-BE/wiki/%F0%9F%93%98-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D)  
-[트러블 슈팅]()  
-[회고]()  
