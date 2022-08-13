@@ -12,7 +12,7 @@
 
 ## 📔 팀구성
 
-### 💙 BE 백둥이
+### 🔹 BE 백둥이
 <table>
   <tr>
     <td align="center"><b>kuber/쿠버</b></td>
@@ -51,7 +51,7 @@
 </table>
 
 
-### 🧡 FE 프롱이
+### 🔸 FE 프롱이
 <table>
   <tr>
     <td align="center"><b>Retto/레토</b></td>
