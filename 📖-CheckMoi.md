@@ -1,8 +1,8 @@
-## 💌 개요
+## 🏴 개요
 
 ### 🔹 프로젝트 설명
 
-### 🏴 프로젝트 목표
+### 🔹 프로젝트 목표
 
 <br/>
 
@@ -120,7 +120,7 @@ CD | Jenkins
 
 <br/>
 
-## 📔 Quick Access
+## ⚡ Quick Access
 ### [🔖 CheckMoi Wiki](https://github.com/prgrms-web-devcourse/Team-Books-CheckMoi-BE/wiki)
 ### [🔖 CheckMoi Notion](https://www.notion.so/backend-devcourse/06-Books-dab9bffd2494431f9cb0a23a37119e4a)
 ### [🔖 개발 서버](https://dev.checkmoi.ga)
