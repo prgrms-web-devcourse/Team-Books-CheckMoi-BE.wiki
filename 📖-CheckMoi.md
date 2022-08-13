@@ -118,9 +118,6 @@ CD | Jenkins
 </body>
 </html>
 
-
-### 🔸 FE 기술 스택
-
 <br/>
 
 ## 📔 Quick Access
