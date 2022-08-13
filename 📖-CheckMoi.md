@@ -1,2 +1,96 @@
-Welcome to the 06_Team_BE wiki!
 # 리드미
+
+## 팀구성
+
+### BE
+<table>
+  <tr>
+    <td align="center"><b>kuber/쿠버</b></td>
+    <td align="center"><b>kimyo/김요</b></td>
+    <td align="center"><b>noolee/누리</b></td>
+    <td align="center"><b>noah/노아</b></td>
+  </tr>
+  <tr>
+    <td>
+        <a href="https://github.com/zxcv9203">
+            <img src="https://avatars.githubusercontent.com/u/41960243?v=4" width="100px" />
+        </a>
+    </td>
+    <td>
+        <a href="https://github.com/kimziou77">
+            <img src="https://avatars.githubusercontent.com/u/41179265?s=96&v=4" width="100px" />
+        </a>
+    </td>
+    <td>
+        <a href="https://github.com/ynoolee">
+            <img src="https://avatars.githubusercontent.com/u/53856184?v=4" width="100px" />
+        </a>
+    </td>
+    <td>
+        <a href="https://github.com/ICCHOI">
+            <img src="https://avatars.githubusercontent.com/u/48702370?v=4" width="100px" />
+        </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/zxcv9203">김용철</a></td>
+    <td align="center"><a href="https://github.com/kimziou77">김수빈</a></td>
+    <td align="center"><a href="https://github.com/ynoolee">이연우</a></td>
+    <td align="center"><a href="https://github.com/ICCHOI">최인창</a></td>
+  </tr>
+</table>
+
+
+### FE
+<table>
+  <tr>
+    <td align="center"><b>Retto/레토</b></td>
+    <td align="center"><b>Feel/필</b></td>
+    <td align="center"><b>Min/민</b></td>
+    <td align="center"><b>Lina/리나</b></td>
+    <td align="center"><b>Buzz/버즈</b></td>
+  </tr>
+  <tr>
+    <td>
+        <a href="https://github.com/1">
+            <img src="https://avatars.githubusercontent.com/u/41179265?s=96&v=4" width="100px" />
+        </a>
+    </td>
+    <td>
+        <a href="https://github.com/2">
+            <img src="https://avatars.githubusercontent.com/u/41179265?s=96&v=4" width="100px" />
+        </a>
+    </td>
+    <td>
+        <a href="https://github.com/3">
+            <img src="https://avatars.githubusercontent.com/u/41179265?s=96&v=4" width="100px" />
+        </a>
+    </td>
+    <td>
+        <a href="https://github.com/4">
+            <img src="https://avatars.githubusercontent.com/u/41179265?s=96&v=4" width="100px" />
+        </a>
+    </td>
+    <td>
+        <a href="https://github.com/5">
+            <img src="https://avatars.githubusercontent.com/u/41179265?s=96&v=4" width="100px" />
+        </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center"><a href="https://github.com/1">엄윤성</a></td>
+    <td align="center"><a href="https://github.com/2">고광필</a></td>
+    <td align="center"><a href="https://github.com/3">김민기</a></td>
+    <td align="center"><a href="https://github.com/4">박인화</a></td>
+    <td align="center"><a href="https://github.com/5">정종관</a></td>
+  </tr>
+</table>
+
+
+### 개발 언어 및 활용기술
+
+
+---
+
+WIKI 링크들
