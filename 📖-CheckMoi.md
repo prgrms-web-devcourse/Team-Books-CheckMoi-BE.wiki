@@ -102,6 +102,24 @@
 ## 📔 기술 스택
 
 ### 🔹 BE 기술 스택
+<html>
+<body>
+<!--StartFragment-->
+
+카테고리 | 사용 툴
+-- | --
+언어 | Java JDK 17
+빌드 | Gradle
+DB | AWS RDS + MySQL8
+ORM | Data JPA + QueryDsl
+문서화 | RestDocs + Swagger
+보안 | Spring Security + OAuth2
+CI/CD | Github Action + Jenkins
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 ### 🔸 FE 기술 스택
 
