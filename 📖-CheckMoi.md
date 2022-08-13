@@ -18,6 +18,7 @@
     <td align="center"><b>kimyo/김요</b></td>
     <td align="center"><b>noolee/누리</b></td>
     <td align="center"><b>noah/노아</b></td>
+    <td align="center"><b>R/멘토님</b></td>
   </tr>
   <tr>
     <td>
@@ -40,12 +41,18 @@
             <img src="https://avatars.githubusercontent.com/u/48702370?v=4" width="100px" />
         </a>
     </td>
+    <td>
+        <a href="https://github.com/SeokRae">
+            <img src="https://avatars.githubusercontent.com/u/17922700?v=4" width="100px" />
+        </a>
+    </td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/zxcv9203">김용철</a></td>
     <td align="center"><a href="https://github.com/kimziou77">김수빈</a></td>
     <td align="center"><a href="https://github.com/ynoolee">이연우</a></td>
     <td align="center"><a href="https://github.com/ICCHOI">최인창</a></td>
+    <td align="center"><a href="https://github.com/SeokRae">R</a></td>
   </tr>
 </table>
 
