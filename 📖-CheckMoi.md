@@ -88,11 +88,11 @@
   </tr>
 
   <tr>
-    <td align="center"><a href="https://github.com/1">엄윤성</a></td>
-    <td align="center"><a href="https://github.com/2">고광필</a></td>
-    <td align="center"><a href="https://github.com/3">김민기</a></td>
-    <td align="center"><a href="https://github.com/4">박인화</a></td>
-    <td align="center"><a href="https://github.com/5">정종관</a></td>
+    <td align="center"><a href="https://github.com/blacktoast">엄윤성</a></td>
+    <td align="center"><a href="https://github.com/feel0321">고광필</a></td>
+    <td align="center"><a href="https://github.com/93minki">김민기</a></td>
+    <td align="center"><a href="https://github.com/parkinhwa">박인화</a></td>
+    <td align="center"><a href="https://github.com/devBuzz142">정종관</a></td>
   </tr>
 </table>
 
