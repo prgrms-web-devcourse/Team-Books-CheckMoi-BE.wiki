@@ -113,8 +113,10 @@
 DB | AWS RDS + MySQL8
 ORM | Data JPA + QueryDsl
 문서화 | RestDocs + Swagger
+테스트 | Junit5, Mockito
 보안 | Spring Security + OAuth2
-CI/CD | Github Action + Jenkins
+CI | Github Action
+CD | Jenkins
 
 <!--EndFragment-->
 </body>
