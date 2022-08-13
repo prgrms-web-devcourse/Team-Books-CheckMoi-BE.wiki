@@ -1,6 +1,9 @@
 ### [🔖 CheckMoi Notion Page](https://www.notion.so/backend-devcourse/06-Books-dab9bffd2494431f9cb0a23a37119e4a)
 
-## 팀구성
+## 📔 개요
+
+
+## 📔 팀구성
 
 ### 💙 BE 백둥이
 <table>
@@ -87,7 +90,7 @@
   </tr>
 </table>
 
-## 기술 스택
+## 📔 기술 스택
 
 ### 🔹 BE 기술 스택
 
@@ -96,4 +99,4 @@
 
 ---
 
-WIKI 링크들
+## 📔 WIKI 링크들
