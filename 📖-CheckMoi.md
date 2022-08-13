@@ -1,5 +1,3 @@
-# 리드미
-
 ### [🔖 CheckMoi Notion Page](https://www.notion.so/backend-devcourse/06-Books-dab9bffd2494431f9cb0a23a37119e4a)
 
 ## 팀구성
