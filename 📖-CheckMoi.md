@@ -1,10 +1,14 @@
 ### [🔖 CheckMoi Notion Page](https://www.notion.so/backend-devcourse/06-Books-dab9bffd2494431f9cb0a23a37119e4a)
 
+<br/>
+
 ## 📔 개요
 
-### 프로젝트 설명
+### 🔶 프로젝트 설명
 
-### 프로젝트 목표
+### 🔷 프로젝트 목표
+
+<br/>
 
 ## 📔 팀구성
 
@@ -93,10 +97,14 @@
   </tr>
 </table>
 
+<br/>
+
 ## 📔 기술 스택
 
 ### 🔹 BE 기술 스택
 
 ### 🔸 FE 기술 스택
+
+<br/>
 
 ## 📔 WIKI 링크들
