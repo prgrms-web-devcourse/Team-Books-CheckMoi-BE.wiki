@@ -95,9 +95,7 @@
 
 <br/>
 
-## 📔 기술 스택
-
-### 🔹 BE 기술 스택
+## 🔨 기술 스택
 <html>
 <body>
 <!--StartFragment-->
