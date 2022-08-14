@@ -6,7 +6,7 @@
 (아래 새 이름은 북쩍이)
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/41179265/184531603-77aabb78-349a-484a-adc2-fd7bde8a9b64.png" alt="checkmoi"/>
+<img src="https://user-images.githubusercontent.com/41179265/184532767-3bc962fd-79ac-4f00-9ef7-06b6b642d82f.png" alt="checkmoi"/>
 </p>
 
 ## ⚡ Quick Access
