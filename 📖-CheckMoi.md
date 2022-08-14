@@ -1,4 +1,9 @@
+# CheckMoi
+![image](https://user-images.githubusercontent.com/41179265/184524017-beed4f4a-27a2-4545-8a0e-f59b19853b0f.png)
+
 ## 🏴 개요
+
+
 
 ### 🔹 프로젝트 진행 기간
 2022.07.21. ~ 2022.08.15.
