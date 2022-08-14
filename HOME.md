@@ -1,6 +1,6 @@
-# [📘 CheckMoi](https://checkmoi.vercel.app/)
+# [CheckMoi](https://checkmoi.vercel.app/)
 
-**도서 기반 스터디 관리 플랫폼**  
+**도서 기반 스터디 관리 플랫폼 📘**  
 책을 모이삼아 살아가는 CheckMoi와 함께 스터디를 개설해 보세요!
 
 <p align="center">
