@@ -1,9 +1,10 @@
 # [📘 CheckMoi](https://checkmoi.vercel.app/)
 
-**도서 기반 스터디 관리 플랫폼**
+**도서 기반 스터디 관리 플랫폼**  
+책을 모이삼아 살아가는 CheckMoi와 함께 스터디를 개설해 보세요!
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/41179265/184531583-0b85d8f5-6654-477e-b4d0-80351d896845.png" alt="checkmoi"/>
+<img src="https://user-images.githubusercontent.com/41179265/184531603-77aabb78-349a-484a-adc2-fd7bde8a9b64.png" alt="checkmoi"/>
 </p>
 
 ## ⚡ Quick Access
