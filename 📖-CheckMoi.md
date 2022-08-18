@@ -5,9 +5,8 @@
 ### 🔹 프로젝트 진행 기간
 2022.07.21. ~ 2022.08.15.
 
-### 🔹 프로젝트 설명
-
-### 🔹 프로젝트 목표
+### 🔹 프로젝트 설명 및 목표
+[책모이 기획 문서](https://github.com/prgrms-web-devcourse/Team-Books-CheckMoi-BE/wiki/%F0%9F%93%98-%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C)
 
 <br/>
 
