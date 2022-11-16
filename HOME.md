@@ -5,8 +5,8 @@
 ## ⚡ Quick Access
 #### [🔖 책모이 바로가기](https://checkmoi.vercel.app/)
 #### [🔖 책모이 발표영상](https://youtu.be/uUuEmXDYroE)
-#### [🔖 개발 서버](https://dev.checkmoi.ga/docs/index.html)
-#### [🔖 운영 서버](https://checkmoi.ga/docs/index.html)
+#### [🔖 개발 서버(Close)](https://dev.checkmoi.ga/docs/index.html)
+#### [🔖 운영 서버(Close)](https://checkmoi.ga/docs/index.html)
 
 ---
 
